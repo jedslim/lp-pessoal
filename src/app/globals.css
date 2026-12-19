@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 
 @custom-variant dark (&:is(.dark *));
+/* Tela larga e alta o bastante para fixar uma lista enquanto a página rola */
+@custom-variant pin (@media (min-width: 1024px) and (min-height: 760px));
 
 @theme inline {
   /* Paleta da marca — uso: bg-surface, text-red-primary, bg-bone, text-ink... */
