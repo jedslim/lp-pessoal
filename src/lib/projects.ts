@@ -107,6 +107,7 @@ export const projects: Project[] = [
     tags: ["WordPress", "PHP", "ACF", "APIs"],
     ...media("ferradura"),
     host: "ferradurahotel.com.br/resort",
+    url: "https://ferradurahotel.com.br/resort/",
   },
   {
     slug: "ferradura-private",
@@ -118,6 +119,7 @@ export const projects: Project[] = [
     tags: ["WordPress", "PHP", "ACF", "APIs"],
     ...media("ferradura-private"),
     host: "ferradurahotel.com.br/ferradura-private",
+    url: "https://ferradurahotel.com.br/ferradura-private/",
   },
   {
     slug: "vans-mil",
