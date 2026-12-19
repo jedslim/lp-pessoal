@@ -95,6 +95,30 @@ export const COMPANION_STOPS: readonly CompanionStop[] = [
     tone: 1,
   },
   {
+    // Diagnóstico: pousado nos cards do site de exemplo, embaixo dos achados,
+    // como quem acompanha a leitura
+    id: "scan",
+    tip: (r) => ({ x: r.left + r.width * 0.42, y: r.top + r.height * 0.66 }),
+    aim: null,
+    tone: 0,
+  },
+  {
+    // Diagnóstico: na coluna de prioridade da folha do plano de ação
+    id: "report",
+    tip: (r) => ({ x: r.left + r.width * 0.88, y: r.top + r.height * 0.34 }),
+    aim: null,
+    tone: 1,
+  },
+  {
+    // Diagnóstico: à direita do botão final, mirando nele, com um toque de
+    // vez em quando (o corpo fica fora do texto e da legenda)
+    id: "cta",
+    tip: (r, s) => ({ x: r.right + s * 0.05, y: r.top + r.height * 0.5 }),
+    aim: (r) => ({ x: r.left + r.width * 0.6, y: r.top + r.height * 0.5 }),
+    tone: 0,
+    tap: { every: 4.2 },
+  },
+  {
     // Contato: sobre a tecla deploy (topo dela), com um toque de vez em quando
     // (só visual: nada é clicado)
     id: "contact",

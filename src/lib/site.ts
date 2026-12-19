@@ -1,7 +1,7 @@
 const PHONE = "5522988687417"
 
 /** Link do WhatsApp com a mensagem já preenchida. */
-function whatsapp(message: string) {
+export function whatsapp(message: string) {
   return `https://wa.me/${PHONE}?text=${encodeURIComponent(message)}`
 }
 
@@ -26,6 +26,10 @@ export const site = {
   ),
   whatsappIdea: whatsapp(
     "Oi, Jedson! Vim pelo seu site e tenho uma ideia para conversar.",
+  ),
+  /** Página /diagnostico-digital: a mensagem já pede o endereço do site. */
+  whatsappDiagnostic: whatsapp(
+    "Olá, Jedson! Vim pela página de diagnóstico digital. Meu site é: ___. O que mais me incomoda hoje é: ___",
   ),
   // Coloque o PDF em public/ e informe o caminho (ex.: "/curriculo-jedson-santos.pdf").
   // Enquanto for null, o botão "Baixar currículo" não aparece.

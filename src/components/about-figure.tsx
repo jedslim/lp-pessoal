@@ -118,7 +118,14 @@ function ModeLabel({ color }: { color: boolean }) {
  * cursor e as camadas se separam em profundidade: a foto anda mais que o
  * bloco, a luz de estúdio escorrega junto e a régua marca a altura.
  */
-export function AboutFigure({ className }: { className?: string }) {
+export function AboutFigure({
+  className,
+  fig = "fig. 05",
+}: {
+  className?: string
+  /** Número da figura na legenda (o da seção onde ela aparece). */
+  fig?: string
+}) {
   const ref = useRef<HTMLDivElement>(null)
   const rulerRef = useRef<HTMLSpanElement>(null)
   const reduce = useReducedMotion()
@@ -263,7 +270,7 @@ export function AboutFigure({ className }: { className?: string }) {
       <figcaption className="border-ink/15 text-ink-muted mt-10 flex items-baseline justify-between gap-4 border-t pt-3 text-sm lg:mt-12">
         <span>
           {/* Cada figura leva o número da sua seção (01 Trabalho, 03 Stack) */}
-          <span className="text-label text-[#c1070f]">fig. 05</span>
+          <span className="text-label text-[#c1070f]">{fig}</span>
           <span aria-hidden className="text-ink/30 mx-2">
             /
           </span>

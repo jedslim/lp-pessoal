@@ -353,3 +353,26 @@
   }
 }
 
+
+/* Acordeão das perguntas (/diagnostico-digital): a resposta abre animando a
+   altura onde o navegador interpola `auto`; nos outros, abre seco */
+@supports selector(::details-content) {
+  .faq-item {
+    interpolate-size: allow-keywords;
+  }
+  .faq-item::details-content {
+    block-size: 0;
+    overflow: clip;
+    transition:
+      block-size 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+      content-visibility 0.5s allow-discrete;
+  }
+  .faq-item[open]::details-content {
+    block-size: auto;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .faq-item::details-content {
+      transition: none;
+    }
+  }
+}

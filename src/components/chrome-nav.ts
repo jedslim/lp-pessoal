@@ -32,6 +32,12 @@ export const sections = [
     blurb: "Stack, capacidades e o lado técnico",
   },
   {
+    id: "diagnostico",
+    href: "/diagnostico-digital",
+    label: "Diagnóstico",
+    blurb: "O que impede seu site de gerar clientes",
+  },
+  {
     id: "contato",
     href: "/#contato",
     label: "Contato",
